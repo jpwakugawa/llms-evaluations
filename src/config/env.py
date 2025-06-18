@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 MARITALK_API_KEY = os.getenv("MARITALK_API_KEY", "")
+MARITALK_MODEL = os.getenv("MARITALK_MODEL", "")
 
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY", "")
 PINECONE_INDEX_HOST = os.getenv("PINECONE_INDEX_HOST", "")

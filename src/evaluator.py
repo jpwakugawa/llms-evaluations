@@ -21,7 +21,7 @@ class Evaluator:
         """
         self.embedding: BaseEmbedding = PineconeEmbedding()
         self.maritalk_llm = ChatMaritalk(
-            model="sabiazinho-3",
+            model=env.MARITALK_MODEL,
             api_key=env.MARITALK_API_KEY,
             temperature=0.7,
             max_tokens=100,
