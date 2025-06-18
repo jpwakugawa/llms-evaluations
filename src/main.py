@@ -18,17 +18,28 @@ async def start_evaluation_from_csv(csv_path: str):
     evaluator = Evaluator()
 
     for idx, row in df.iterrows():
-        user_input = row["user_input"]
-        expected_output = row["expected_output"]
+        try:
+            user_input = row["user_input"]
+            expected_output = row["expected_output"]
 
-        score = await evaluator.get_single_turn_ascore(user_input, expected_output)
-        logging.info(
-            f"[{idx}] user_input: {user_input[:50]}... | Single turn score: {score}"
-        )
-        df.at[idx, "score"] = score
-        df.at[idx, "metric"] = "single_turn_ascore"
+            context_precision = await evaluator.get_context_precision(
+                user_input, expected_output
+            )
+            context_recall = await evaluator.get_context_recall(
+                user_input, expected_output
+            )
+            df.at[idx, "context_precision"] = context_precision
+            df.at[idx, "context_recall"] = context_recall
+            logging.info(
+                f"Processed row {idx}/{len(df)}: Precision={context_precision}, Recall={context_recall}"
+            )
+        except Exception as e:
+            logging.error(f"Error processing row {idx}: {e}")
+            df.at[idx, "context_precision"] = "error"
+            df.at[idx, "context_recall"] = "error"
+            continue
 
-    results_df = df[["id", "metric", "score"]]
+    results_df = df[["id", "context_precision", "context_recall"]]
     results_df.to_csv(RESULTS_DATASET, index=False)
     logging.info(f"Scores saved to {RESULTS_DATASET}")
 

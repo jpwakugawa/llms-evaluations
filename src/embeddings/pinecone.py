@@ -51,6 +51,6 @@ class PineconeEmbedding(BaseEmbedding):
             else []
         )
 
-        logging.info(f"Search results: {results}")
+        logging.debug(f"Search results for {text}: {results}")
 
         return retrieved_contexts

@@ -5,7 +5,7 @@ from config import env
 from langchain_community.chat_models import ChatMaritalk
 from ragas.llms import LangchainLLMWrapper
 from ragas import SingleTurnSample
-from ragas.metrics import LLMContextPrecisionWithoutReference
+from ragas.metrics import LLMContextPrecisionWithReference, LLMContextRecall
 
 
 class Evaluator:
@@ -27,18 +27,30 @@ class Evaluator:
             max_tokens=100,
         )
         self.evaluator_llm = LangchainLLMWrapper(self.maritalk_llm)
-        self.context_precision = LLMContextPrecisionWithoutReference(
-            llm=self.evaluator_llm
-        )
 
-    async def get_single_turn_ascore(self, user_input: str, response: str) -> float:
+    async def get_context_precision(self, user_input: str, reference: str) -> float:
         retrieved_contexts = self.embedding.search_text(user_input)
 
         sample = SingleTurnSample(
             user_input=user_input,
-            response=response,
+            reference=reference,
             retrieved_contexts=retrieved_contexts,
         )
 
-        score = await self.context_precision.single_turn_ascore(sample)
+        context_precision = LLMContextPrecisionWithReference(llm=self.evaluator_llm)
+
+        score = await context_precision.single_turn_ascore(sample)
+        return score
+
+    async def get_context_recall(self, user_input: str, reference: str) -> float:
+        retrieved_contexts = self.embedding.search_text(user_input)
+
+        sample = SingleTurnSample(
+            user_input=user_input,
+            reference=reference,
+            retrieved_contexts=retrieved_contexts,
+        )
+
+        context_recall = LLMContextRecall(llm=self.evaluator_llm)
+        score = await context_recall.single_turn_ascore(sample)
         return score
