@@ -1,5 +1,4 @@
-from embeddings.base import BaseEmbedding
-from embeddings.pinecone import PineconeEmbedding
+from evaluators.base import BaseEvaluator
 from config import env
 
 from langchain_community.chat_models import ChatMaritalk
@@ -8,7 +7,7 @@ from ragas import SingleTurnSample
 from ragas.metrics import LLMContextPrecisionWithReference, LLMContextRecall
 
 
-class Evaluator:
+class MaritalkEvaluator(BaseEvaluator):
     """
     Evaluator class for performing evaluations using a specified embedding model and LLM.
 
@@ -19,7 +18,6 @@ class Evaluator:
         """
         Initializes the Evaluator instance.
         """
-        self.embedding: BaseEmbedding = PineconeEmbedding()
         self.maritalk_llm = ChatMaritalk(
             model=env.MARITALK_MODEL,
             api_key=env.MARITALK_API_KEY,
@@ -28,9 +26,9 @@ class Evaluator:
         )
         self.evaluator_llm = LangchainLLMWrapper(self.maritalk_llm)
 
-    async def get_context_precision(self, user_input: str, reference: str) -> float:
-        retrieved_contexts = self.embedding.search_text(user_input)
-
+    async def get_context_precision(
+        self, user_input: str, reference: str, retrieved_contexts: list[str]
+    ) -> float:
         sample = SingleTurnSample(
             user_input=user_input,
             reference=reference,
@@ -42,9 +40,9 @@ class Evaluator:
         score = await context_precision.single_turn_ascore(sample)
         return score
 
-    async def get_context_recall(self, user_input: str, reference: str) -> float:
-        retrieved_contexts = self.embedding.search_text(user_input)
-
+    async def get_context_recall(
+        self, user_input: str, reference: str, retrieved_contexts: list[str]
+    ) -> float:
         sample = SingleTurnSample(
             user_input=user_input,
             reference=reference,
