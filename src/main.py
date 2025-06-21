@@ -3,14 +3,18 @@ from embeddings.pinecone import PineconeEmbedding
 from embeddings.base import BaseEmbedding
 from evaluators.base import BaseEvaluator
 from evaluators.maritalk import MaritalkEvaluator
+from evaluators.aws import AWSEvaluator
 
 import asyncio
 import logging
 import pandas as pd
 from typing import Hashable
+from datetime import datetime
 
 
-RESULTS_DATASET = "datasets/evaluated_scores.csv"
+RESULTS_DATASET = (
+    f"datasets/evaluated_scores/{datetime.now().strftime('%H:%M:%S-%Y%m%d')}.csv"
+)
 TEST_CASES_DATASET = "datasets/test_cases.csv"
 TOP_K = 5
 
@@ -52,13 +56,14 @@ async def evaluate_contexts(
 async def start_evaluation_from_csv(csv_path: str):
     df = pd.read_csv(csv_path)
 
-    evaluator: BaseEvaluator = MaritalkEvaluator()
+    evaluator: BaseEvaluator = AWSEvaluator()
     embedding: BaseEmbedding = PineconeEmbedding()
 
     for idx, row in df.iterrows():
         user_input = row["user_input"]
         expected_output = row["expected_output"]
 
+        logging.info(f"Processing row {idx}: {user_input}")
         # Simple search
         simple_retrieved_contexts = embedding.search_text(user_input, top_k=TOP_K)
         await evaluate_contexts(
