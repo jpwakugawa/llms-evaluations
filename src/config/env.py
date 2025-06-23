@@ -18,4 +18,3 @@ PINECONE_INDEX_HOST = os.getenv("PINECONE_INDEX_HOST", "")
 PINECONE_INDEX = os.getenv("PINECONE_INDEX", "")
 
 LOGGING_LEVEL = os.getenv("LOGGING_LEVEL", "info")
-DATASET_FILE: str = os.getenv("DATASET_FILE", "datasets/main.csv")

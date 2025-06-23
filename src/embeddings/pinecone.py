@@ -50,7 +50,7 @@ class PineconeEmbedding(BaseEmbedding):
             list[str]: A list of retrieved contexts or search results.
         """
         results = index.search(
-            namespace="__default__",
+            namespace="",
             query={"inputs": {"text": text}, "top_k": top_k},
         )
 

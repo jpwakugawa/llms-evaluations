@@ -48,15 +48,15 @@ async def evaluate_contexts(
         )
     except Exception as e:
         logging.error(f"Error processing row {idx} with {prefix}: {e}")
-        df.at[idx, f"context_precision w/ {prefix}"] = "error"
-        df.at[idx, f"context_recall w/ {prefix}"] = "error"
-        df.at[idx, f"top_context w/ {prefix}"] = "error"
+        df.at[idx, f"context_precision w/ {prefix}"] = e
+        df.at[idx, f"context_recall w/ {prefix}"] = e
+        df.at[idx, f"top_context w/ {prefix}"] = e
 
 
 async def start_evaluation_from_csv(csv_path: str):
     df = pd.read_csv(csv_path)
 
-    evaluator: BaseEvaluator = AWSEvaluator()
+    evaluator: BaseEvaluator = MaritalkEvaluator()
     embedding: BaseEmbedding = PineconeEmbedding()
 
     for idx, row in df.iterrows():
