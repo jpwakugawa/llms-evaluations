@@ -13,7 +13,7 @@ from datetime import datetime
 
 
 RESULTS_DATASET = (
-    f"datasets/evaluated_scores/{datetime.now().strftime('%H:%M:%S-%Y%m%d')}.csv"
+    f"datasets/evaluated_scores/{datetime.now().strftime('%Y%m%d-%H-%M-%S')}.csv"
 )
 TEST_CASES_DATASET = "datasets/test_cases.csv"
 TOP_K = 5
