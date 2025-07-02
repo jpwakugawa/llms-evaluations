@@ -4,6 +4,7 @@ from embeddings.base import BaseEmbedding
 from evaluators.base import BaseEvaluator
 from evaluators.maritalk import MaritalkEvaluator
 from evaluators.aws import AWSEvaluator
+from evaluators.openrouter import OpenRouterEvaluator
 
 import asyncio
 import logging
@@ -56,7 +57,7 @@ async def evaluate_contexts(
 async def start_evaluation_from_csv(csv_path: str):
     df = pd.read_csv(csv_path)
 
-    evaluator: BaseEvaluator = MaritalkEvaluator()
+    evaluator: BaseEvaluator = OpenRouterEvaluator()
     embedding: BaseEmbedding = PineconeEmbedding()
 
     for idx, row in df.iterrows():
