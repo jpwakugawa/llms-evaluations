@@ -1,4 +1,4 @@
-from embeddings.base import BaseEmbedding
+from vector_retrievers.base import BaseVectorRetriever
 from config import env
 
 from pinecone import Pinecone
@@ -13,11 +13,11 @@ pc = Pinecone(env.PINECONE_API_KEY)
 index = pc.Index(env.PINECONE_INDEX)
 
 
-class PineconeEmbedding(BaseEmbedding):
+class PineconeVectorRetriever(BaseVectorRetriever):
     """
     Pinecone embedding model for text search.
 
-    This class extends the BaseEmbedding class and implements the
+    This class extends the BaseVectorRetriever class and implements the
     search_text method to perform text search operations using Pinecone.
 
     Attributes:

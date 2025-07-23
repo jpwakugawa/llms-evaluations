@@ -1,15 +1,15 @@
-from config import logger
-from embeddings.pinecone import PineconeEmbedding
-from embeddings.base import BaseEmbedding
-from evaluators.base import BaseEvaluator
-from evaluators.maritalk import MaritalkEvaluator
-from evaluators.aws import AWSEvaluator
-from evaluators.openrouter import OpenRouterEvaluator
+from evaluator import Evaluator
+from vector_retrievers import PineconeVectorRetriever, BaseVectorRetriever
+from providers import OpenRouterProvider, BaseProvider
+from agents import BaseAgent
 
+from config import logger, env
+from interfaces import TestCase
+
+from langchain_huggingface import HuggingFaceEmbeddings
+import pandas as pd
 import asyncio
 import logging
-import pandas as pd
-from typing import Hashable
 from datetime import datetime
 
 
@@ -22,79 +22,37 @@ TOP_K = 5
 logger.setup_logging()
 
 
-async def evaluate_contexts(
-    evaluator: BaseEvaluator,
-    user_input: str,
-    expected_output: str,
-    retrieved_contexts: list[str],
-    prefix: str,
-    df: pd.DataFrame,
-    idx: Hashable,
-):
-    try:
-        context_precision = await evaluator.get_context_precision(
-            user_input, expected_output, retrieved_contexts
-        )
-        context_recall = await evaluator.get_context_recall(
-            user_input, expected_output, retrieved_contexts
-        )
-        df.at[idx, f"context_precision w/ {prefix}"] = context_precision
-        df.at[idx, f"context_recall w/ {prefix}"] = context_recall
-
-        top_context = retrieved_contexts[0] if retrieved_contexts else ""
-        df.at[idx, f"top_context w/ {prefix}"] = top_context
-
-        logging.info(
-            f"[{prefix}] Row {idx}: Precision={context_precision}, Recall={context_recall}, TopContext={top_context[:50]}"
-        )
-    except Exception as e:
-        logging.error(f"Error processing row {idx} with {prefix}: {e}")
-        df.at[idx, f"context_precision w/ {prefix}"] = e
-        df.at[idx, f"context_recall w/ {prefix}"] = e
-        df.at[idx, f"top_context w/ {prefix}"] = e
-
-
 async def start_evaluation_from_csv(csv_path: str):
     df = pd.read_csv(csv_path)
+    choosen_metrics = env.RAGAS_METRICS.split(",") if env.RAGAS_METRICS else []
 
-    evaluator: BaseEvaluator = OpenRouterEvaluator()
-    embedding: BaseEmbedding = PineconeEmbedding()
+    provider: BaseProvider = OpenRouterProvider()
+    vector_retriever: BaseVectorRetriever = PineconeVectorRetriever()
+    agent = BaseAgent()
 
+    evaluator = Evaluator(
+        llm=provider.get_llm(),
+        embedding_llm=HuggingFaceEmbeddings(
+            model_name="sentence-transformers/all-MiniLM-L6-v2"
+        ),
+        vector_retriever=vector_retriever,
+        base_agent=agent,
+    )
+
+    results = []
     for idx, row in df.iterrows():
-        user_input = row["user_input"]
-        expected_output = row["expected_output"]
-
-        logging.info(f"Processing row {idx}: {user_input}")
-        # Simple search
-        simple_retrieved_contexts = embedding.search_text(user_input, top_k=TOP_K)
-        await evaluate_contexts(
-            evaluator,
-            user_input,
-            expected_output,
-            simple_retrieved_contexts,
-            "simple",
-            df,
-            idx,
+        test_case = TestCase(
+            id=row["id"],
+            user_input=row["user_input"],
+            expected_output=row["expected_output"],
         )
-
-        # Similarity search
-        similarity_retrieved_contexts = embedding.similarity_search(user_input, k=TOP_K)
-        await evaluate_contexts(
-            evaluator,
-            user_input,
-            expected_output,
-            similarity_retrieved_contexts,
-            "similarity",
-            df,
-            idx,
+        result = await evaluator.run(
+            methods=choosen_metrics,
+            test_case=test_case,
         )
+        results.append(result)
 
-    result_cols = ["id"] + [
-        col
-        for col in df.columns
-        if col.startswith("context_") or col.startswith("top_context")
-    ]
-    results_df = df[result_cols]
+    results_df = pd.DataFrame(results)
     results_df.to_csv(RESULTS_DATASET, index=False)
     logging.info(f"Scores saved to {RESULTS_DATASET}")
 
