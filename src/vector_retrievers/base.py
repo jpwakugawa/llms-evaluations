@@ -1,4 +1,4 @@
-class BaseEmbedding:
+class BaseVectorRetriever:
     """
     Base class for embedding models.
 
@@ -11,7 +11,7 @@ class BaseEmbedding:
     """
 
     def __init__(self):
-        """Initializes the BaseEmbedding class."""
+        """Initializes the BaseVectorRetriever class."""
         pass
 
     def search_text(self, text: str) -> list[str]:
@@ -24,5 +24,17 @@ class BaseEmbedding:
             list[str]: A list of retrieved contexts or search results.
         Raises:
             NotImplementedError: If the method is not overridden by a subclass.
+        """
+        raise NotImplementedError("This method should be overridden by subclasses.")
+
+    def similarity_search(self, text: str, k: int = 2) -> list[str]:
+        """
+        Performs a similarity search for the given text.
+
+        Args:
+            text (str): The text to search for.
+            k (int): The number of top results to return.
+        Returns:
+            list[str]: A list of retrieved contexts or search results.
         """
         raise NotImplementedError("This method should be overridden by subclasses.")

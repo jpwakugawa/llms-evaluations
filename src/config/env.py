@@ -4,6 +4,11 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
+RAGAS_METRICS = os.getenv(
+    "RAGAS_METRICS", "context_precision,context_recall,response_relevance"
+)
+
 MARITALK_API_KEY = os.getenv("MARITALK_API_KEY", "")
 MARITALK_MODEL = os.getenv("MARITALK_MODEL", "")
 
