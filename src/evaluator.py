@@ -1,21 +1,19 @@
-from agents.base import BaseAgent
-from vector_retrievers.base import BaseVectorRetriever
-from interfaces import TestCase
-
-from ragas import SingleTurnSample
-from ragas.llms import LangchainLLMWrapper
-from ragas.embeddings import BaseRagasEmbeddings
-from ragas.metrics import (
-    LLMContextPrecisionWithReference,
-    LLMContextRecall,
-    ResponseRelevancy,
-    Faithfulness,
-)
-from langchain_core.messages import BaseMessage
-from langchain_core.language_models.base import BaseLanguageModel
-
-import logging
 import asyncio
+import logging
+from typing import Any
+
+from agents.base import BaseAgent
+from interfaces import TestCase
+from langchain_core.language_models.base import BaseLanguageModel
+from langchain_core.messages import BaseMessage
+from ragas import SingleTurnSample
+from ragas.embeddings import BaseRagasEmbeddings
+from ragas.llms import LangchainLLMWrapper
+from ragas.metrics import Faithfulness
+from ragas.metrics import LLMContextPrecisionWithReference
+from ragas.metrics import LLMContextRecall
+from ragas.metrics import ResponseRelevancy
+from vector_retrievers.base import BaseVectorRetriever
 
 
 class Evaluator:
@@ -34,8 +32,19 @@ class Evaluator:
         self.vector_retriever = vector_retriever
         self.base_agent = base_agent
 
-    async def run(self, methods: list[str], test_case: TestCase) -> dict[str, float]:
+    async def run(self, methods: list[str], test_case: TestCase) -> dict[str, Any]:
         result = {"id": test_case.id}
+
+        retrieved_contexts = self.get_retrieved_contexts(test_case.user_input)
+        agent_response = self.get_agent_response(test_case.user_input)
+
+        result["retrieved_contexts_count"] = str(len(retrieved_contexts))
+        result["top_context"] = retrieved_contexts[0] if retrieved_contexts else ""
+        result["agent_response"] = agent_response
+        result["agent_response_length"] = str(
+            len(agent_response) if agent_response else 0
+        )
+
         for method in methods:
             if not hasattr(self, method):
                 logging.warning(f"Unsupported metric: {method}")
@@ -48,7 +57,8 @@ class Evaluator:
                     result[method] = func(test_case)
             except Exception as e:
                 logging.error(f"Error running method '{method}'. Error: {e}")
-                result[method] = None
+                result[f"{method}_error"] = str(e)
+
         return result
 
     def get_retrieved_contexts(self, user_input: str) -> list[str]:
