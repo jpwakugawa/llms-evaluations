@@ -1,0 +1,217 @@
+id,retrieved_contexts_count,top_context,agent_response,agent_response_length,context_precision,context_recall,response_relevancy,faithfulness,model_name,embedding_model,vector_store,evaluation_timestamp,user_input_length,expected_output_length,context_precision_percentile,context_recall_percentile,response_relevancy_percentile,faithfulness_percentile,average_score,min_score,max_score
+E1,5,"mento (oito semanas). Os achados deste estudo podem
+aumentar a adesão ao exercício, uma vez que permitem
+a adequação do programa de treinamento às necessida-
+des individuais. Os profissionais especializados em trei-
+namento de força e condicionamento podem utilizar
+uma ampla gama de frequências de treinamento para
+otimizar a força e a hipertrofia muscular com um deter-
+minado volume semanal.
+ ❚CONCLUSÃO
+Os programas de treinamento distribuído e de corpo
+inteiro promoveram ganho semelhante de força e es-
+pessura muscular nos membros superiores e inferiores.
+Esses achados sugerem que ambas as estratégias são
+igualmente eficazes em promover adaptações muscula -
+res em indivíduos destreinados durante a fase inicial do
+treinamento (oito semanas).
+ ❚AGRADECIMENTOS
+À Fundação de Amparo à Pesquisa e Inovação do Espírito
+Santo (parecer 84417625/2018) e à Fundação para a
+Ciência e a T ecnologia (UID04045/2020) pelas bolsas
+concedidas para o estudo. As agências financiadoras","Aqui estão algumas dicas para treinar de forma eficiente:
+
+1. Estabeleça metas claras e realistas. Defina objetivos específicos que você quer alcançar, como melhorar seu tempo em uma corrida, aumentar sua força em determinado exercício, etc.
+
+2. Crie um plano de treino estruturado. Organize seus treinos de forma a trabalhar diferentes grupos musculares e habilidades de forma equilibrada.
+
+3. Aumente a carga gradualmente. Não tente fazer muito de uma vez. Aumente a intensidade, duração ou volume dos exercícios aos poucos para evitar lesões.
+
+4. Dê atenção à recuperação. Certifique-se de ter períodos de descanso e sono adequados entre os treinos para que seu corpo possa se recuperar.
+
+5. Preste atenção à sua alimentação. Consuma uma dieta balanceada com carboidratos, proteínas e gorduras saudáveis para fornecer energia e nutrientes.
+
+6. Monitore seu progresso. Anote seus resultados e desempenho para poder acompanhar sua evolução ao longo do tempo.
+
+7. Varie seus treinos. Não faça sempre os mesmos exercícios. Mude a rotina periodicamente para desafiar seu corpo de diferentes maneiras.
+
+8. Escute seu corpo. Aprenda a identificar sinais de fadiga ou lesão e ajuste seu treino quando necessário.
+
+O segredo é ser consistente, paciente e estar atento às suas necessidades individuais. Com um plano bem estruturado, você conseguirá treinar de forma eficiente e segura.",1378,0.99999999998,1.0,0.0892866238451876,0.45454545454545453,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:36:05.006689,45,515,87.5,56.25,75.0,62.5,0.6359580195926605,0.0892866238451876,1.0
+E2,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Infelizmente não tenho informações suficientes sobre um artigo específico de Einstein para poder determinar seu objetivo. Albert Einstein foi um dos físicos mais famosos do século XX, conhecido por suas contribuições revolucionárias à física, como a teoria da relatividade. Ele publicou centenas de artigos científicos ao longo de sua carreira, abordando diversos tópicos da física teórica. Sem mais detalhes sobre o artigo em questão, não posso afirmar com certeza qual era seu objetivo. De modo geral, os artigos científicos de Einstein buscavam apresentar e discutir suas ideias e descobertas, com o objetivo de avançar o conhecimento científico.",649,0.9999999999666667,1.0,0.0,0.3333333333333333,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:36:26.928350,34,99,56.25,56.25,37.5,50.0,0.583333333325,0.0,1.0
+E3,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Infelizmente não tenho informações específicas sobre o método utilizado em um artigo sobre Einstein. Artigos científicos geralmente descrevem a metodologia utilizada na pesquisa realizada, mas sem ter acesso ao artigo em questão, não posso fornecer detalhes sobre o método empregado. Os artigos científicos sobre Einstein provavelmente abordam diversas áreas de sua extensa obra, como física teórica, relatividade, cosmologia, entre outras. Cada estudo teria sua própria metodologia, dependendo do foco da investigação. Para obter informações mais precisas, seria necessário ter acesso ao artigo específico que você está interessado.",633,0.9999999999666667,1.0,0.0,1.0,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:36:52.419523,42,570,56.25,56.25,37.5,93.75,0.7499999999916667,0.0,1.0
+E4,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Infelizmente não tenho informações específicas sobre os resultados de um artigo de Einstein. Einstein foi um dos físicos mais importantes do século XX, conhecido por suas contribuições revolucionárias à física, como a teoria da relatividade. No entanto, sem mais detalhes sobre o artigo em questão, não posso fornecer informações concretas sobre seus resultados. Artigos científicos podem abordar uma ampla variedade de tópicos e descobertas, então precisaria de mais contexto para poder comentar adequadamente sobre os resultados de um trabalho específico de Einstein. Peço desculpas por não poder ser mais útil neste caso.",624,0.699999999965,1.0,0.0,0.16666666666666666,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:37:15.348642,44,321,25.0,56.25,37.5,25.0,0.4666666666579167,0.0,1.0
+E5,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Infelizmente não tenho acesso ao conteúdo específico de um artigo sobre Einstein. Artigos científicos geralmente apresentam diversas conclusões e descobertas, dependendo do foco e da pesquisa realizada. Algumas das principais conclusões e contribuições de Albert Einstein incluem:
+
+- Teoria da Relatividade Restrita (1905) - Estabeleceu que as leis da física são as mesmas para todos os observadores em movimento relativo uniforme.
+
+- Teoria da Relatividade Geral (1915) - Propôs uma nova teoria da gravitação, substituindo a teoria newtoniana e estabelecendo que a gravidade é uma consequência da curvatura do espaço-tempo.
+
+- Efeito Fotoelétrico (1905) - Explicou o fenômeno da emissão de elétrons por materiais quando expostos à luz, o que lhe rendeu o Prêmio Nobel de Física em 1921.
+
+- Equivalência entre massa e energia (E=mc²) - Uma das mais famosas equações, que demonstra a conversão entre massa e energia.
+
+- Contribuições à Mecânica Quântica - Embora não tenha sido o criador da teoria quântica, Einstein fez importantes contribuições ao desenvolvimento dessa área.
+
+Sem ter acesso ao artigo específico, não posso fornecer conclusões mais detalhadas. Mas essas são algumas das principais descobertas e ideias revolucionárias propostas por Albert Einstein ao longo de sua carreira.",1291,0.9999999999,1.0,0.0,0.125,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:37:44.750793,38,141,37.5,56.25,37.5,12.5,0.531249999975,0.0,1.0
+E6,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Infelizmente, não tenho informações suficientes sobre o experimento a que você se refere para poder dizer quanto tempo durou. Experimentos podem ter durações muito variadas, desde minutos a anos, dependendo do tipo de estudo e dos objetivos. Sem mais detalhes sobre o contexto específico, não posso fornecer uma resposta precisa sobre a duração desse experimento em particular. Você poderia me dar mais informações sobre o experimento em questão para que eu possa tentar responder melhor?",488,0.5833333333041666,1.0,0.0,0.25,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:38:04.921678,32,40,12.5,56.25,37.5,37.5,0.45833333332604165,0.0,1.0
+E7,5,"prévia.(7) As seguintes mensurações foram realizadas do
+lado direito  do corpo: bíceps braquial (EMBB), tríceps
+braquial (EMTB), vasto laterial (EMVL) e reto femoral
+(EMRF). As mensurações do membro superior e infe-
+rior foram realizadas com os participantes em pé e na
+posição supinada, respectivamente. As mensurações
+nas faces anterior e posterior do braço foram realiza-
+das a 60% da distância entre o epicôndilo lateral do
+úmero e o acrômio. As mensurações dos músculos da
+coxa foram realizadas a 50% da distância entre o côn-
+dilo lateral do fêmur e o trocânter maior. O membro
+foi contido para minimizar a movimentação indese-
+jável durante as mensurações. Os pontos de medição
+foram marcados com henna para garantir a repetibili-
+dade antes e após a intervenção. As marcações foram
+retocadas semanalmente. As imagens foram adquiridas entre 48 e 72 horas
+após a última sessão de treinamento, a fim de evitar
+possíveis interferências do aumento de volume muscu -","A espessura muscular pode ser avaliada por diferentes métodos, dependendo do objetivo da avaliação e da acessibilidade aos equipamentos. Alguns dos principais métodos utilizados incluem:
+
+1. Ultrassonografia: É um método não invasivo que utiliza ondas sonoras para obter imagens dos músculos. Essa técnica permite medir a espessura muscular de forma precisa e reprodutível.
+
+2. Tomografia computadorizada (TC) e Ressonância magnética (RM): Esses exames de imagem fornecem informações detalhadas sobre a estrutura e composição dos músculos, incluindo a espessura.
+
+3. Bioimpedância elétrica: Essa técnica utiliza a passagem de uma corrente elétrica pelo corpo para estimar a composição corporal, incluindo a massa muscular.
+
+4. Medidas antropométricas: Métodos como a medição da circunferência do braço ou da coxa podem fornecer uma estimativa indireta da espessura muscular.
+
+5. Dinamometria: A força muscular pode ser avaliada por meio de testes de força, como o teste de preensão manual, que pode dar informações indiretas sobre a espessura muscular.
+
+A escolha do método depende de fatores como a acessibilidade ao equipamento, a precisão desejada, a população-alvo (por exemplo, crianças, idosos, atletas) e o objetivo da avaliação (diagnóstico, acompanhamento de tratamento, pesquisa, etc.). É importante considerar as vantagens e limitações de cada técnica para selecionar a mais adequada para cada situação.",1414,0.99999999998,1.0,0.2848841397774258,0.8888888888888888,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:38:43.011011,38,179,87.5,56.25,100.0,75.0,0.7934432571615787,0.2848841397774258,1.0
+E8,5,"pectivamente. O TE foi expresso em diferenças absolu -
+tas (pré e pós) entre os valores brutos das variáveis, em-
+pregando-se a diferença entre duas médias baseada em
+unidades padronizada (valor d de Cohen). Os valores
+d de Cohen foram interpretados qualitativamente se-
+gundo os seguintes limiares: <0,2, trivial; 0,2 a 0,6, pe-
+queno; 0,6 a 1,2, moderado; 1,2 a 2,0, grande; 2,0 a 4,0,
+muito grande e >4,0, quase perfeito. Na presença de so-
+breposição de intervalos de confiança de 90%, valores
+positivos e negativos pequenos atribuídos à magnitude
+foram considerados incertos. Caso contrário, a magni -
+tude observada foi a magnitude considerada. As análi-
+ses estatísticas foram realizadas por meio do software
+(SPSS), versão 22.0 (IBM Corp., Armonk, NY, EUA).
+O nível de significância estabelecido foi de p≤0,05.
+Tabela 1. Programas de treinamento distribuído e de corpo inteiro
+Sessão Segunda-feira Terça-feira Quarta-feira Quinta-feira Sexta-feiraTotal de séries por","A análise estatística é um processo complexo que envolve diversas etapas e técnicas, dependendo do tipo de estudo e dos objetivos da análise. De forma geral, as principais etapas da análise estatística incluem:
+
+1. Coleta de dados: Obtenção dos dados relevantes para o estudo, seja por meio de experimentos, observações, questionários, etc.
+
+2. Organização e preparação dos dados: Estruturação dos dados em um formato adequado para a análise, como planilhas ou bancos de dados.
+
+3. Exploração e descrição dos dados: Realização de análises descritivas, como cálculo de medidas de tendência central (média, mediana, moda) e de dispersão (desvio padrão, variância).
+
+4. Seleção de testes estatísticos: Escolha das técnicas estatísticas mais apropriadas para responder às perguntas de pesquisa, como testes de hipóteses, análises de correlação, regressão, etc.
+
+5. Aplicação dos testes estatísticos: Execução dos testes selecionados, utilizando software estatístico ou cálculos manuais.
+
+6. Interpretação dos resultados: Análise dos resultados obtidos, avaliando a significância estatística, a magnitude dos efeitos e a relevância prática.
+
+7. Comunicação dos resultados: Apresentação dos achados da análise estatística, geralmente por meio de relatórios, gráficos e tabelas.
+
+É importante ressaltar que a análise estatística requer conhecimento especializado e deve ser realizada com rigor metodológico, a fim de garantir a validade e confiabilidade dos resultados. Dependendo da complexidade do estudo, é comum a participação de profissionais da área de estatística ou bioestatística.",1582,0.99999999998,1.0,0.27307794347820663,1.0,anthropic/claude-3-haiku,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:39:21.045374,36,136,87.5,56.25,87.5,93.75,0.8182694858645516,0.27307794347820663,1.0

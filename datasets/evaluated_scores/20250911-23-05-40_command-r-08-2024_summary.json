@@ -1,0 +1,10 @@
+{
+  "total_test_cases": 8,
+  "successful_evaluations": 8,
+  "average_context_precision": 0.6736111110882581,
+  "average_context_recall": 0.71875,
+  "average_response_relevancy": 0.1633803459897032,
+  "average_faithfulness": 0.2,
+  "evaluation_date": "2025-09-11T23:11:05.765219",
+  "model_used": "cohere/command-r-08-2024"
+}
