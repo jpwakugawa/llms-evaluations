@@ -49,12 +49,6 @@ ignore = B6
 # will not cause a violation, but "WIP: my title" will.
 # words=wip
 
-[title-match-regex]
-# python like regex (https://docs.python.org/2/library/re.html) that the
-# commit-msg title must be matched to.
-# Note that the regex can contradict with other rules if not used correctly
-# (e.g. title-must-not-contain-word).
-regex = ^PSAP-\d+ - .+
 
 # [body-max-line-length]
 # line-length=72

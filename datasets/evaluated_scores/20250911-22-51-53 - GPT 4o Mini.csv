@@ -1,0 +1,241 @@
+id,retrieved_contexts_count,top_context,agent_response,agent_response_length,context_precision,context_recall,response_relevancy,faithfulness,model_name,embedding_model,vector_store,evaluation_timestamp,user_input_length,expected_output_length,context_precision_error,context_precision_percentile,context_recall_percentile,response_relevancy_percentile,faithfulness_percentile,average_score,min_score,max_score
+E1,5,"mento (oito semanas). Os achados deste estudo podem
+aumentar a adesão ao exercício, uma vez que permitem
+a adequação do programa de treinamento às necessida-
+des individuais. Os profissionais especializados em trei-
+namento de força e condicionamento podem utilizar
+uma ampla gama de frequências de treinamento para
+otimizar a força e a hipertrofia muscular com um deter-
+minado volume semanal.
+ ❚CONCLUSÃO
+Os programas de treinamento distribuído e de corpo
+inteiro promoveram ganho semelhante de força e es-
+pessura muscular nos membros superiores e inferiores.
+Esses achados sugerem que ambas as estratégias são
+igualmente eficazes em promover adaptações muscula -
+res em indivíduos destreinados durante a fase inicial do
+treinamento (oito semanas).
+ ❚AGRADECIMENTOS
+À Fundação de Amparo à Pesquisa e Inovação do Espírito
+Santo (parecer 84417625/2018) e à Fundação para a
+Ciência e a T ecnologia (UID04045/2020) pelas bolsas
+concedidas para o estudo. As agências financiadoras","Treinar de forma eficiente envolve uma combinação de planejamento, técnica e recuperação. Aqui estão algumas dicas para otimizar seu treinamento:
+
+1. **Defina Objetivos Claros**: Estabeleça metas específicas, mensuráveis, atingíveis, relevantes e com prazo definido (SMART). Isso ajudará a direcionar seu treinamento.
+
+2. **Crie um Plano de Treinamento**: Desenvolva um programa que inclua diferentes tipos de exercícios (aeróbicos, força, flexibilidade) e que varie ao longo do tempo para evitar platôs.
+
+3. **Aqueça e Alongue**: Sempre comece com um aquecimento adequado para preparar os músculos e articulações. O alongamento dinâmico antes do treino e o alongamento estático após são importantes.
+
+4. **Foque na Técnica**: Priorize a forma correta dos exercícios para evitar lesões e maximizar os resultados. Se necessário, busque a orientação de um profissional.
+
+5. **Varie os Estímulos**: Alterne entre diferentes tipos de exercícios, intensidades e volumes para evitar a adaptação do corpo e manter a motivação.
+
+6. **Escute Seu Corpo**: Preste atenção aos sinais do seu corpo. Se sentir dor ou fadiga excessiva, considere ajustar a intensidade ou dar um tempo para recuperação.
+
+7. **Inclua Dias de Descanso**: O descanso é fundamental para a recuperação muscular e para evitar o overtraining. Planeje dias de descanso ativo ou total.
+
+8. **Alimentação Adequada**: Uma dieta equilibrada é essencial para fornecer a energia necessária e auxiliar na recuperação. Considere a ingestão de proteínas, carboidratos e gorduras saudáveis.
+
+9. **Hidratação**: Mantenha-se bem hidratado antes, durante e após o treino. A desidratação pode afetar seu desempenho e recuperação.
+
+10. **Monitore Seu Progresso**: Registre seus treinos e resultados. Isso ajudará a identificar o que funciona melhor para você e a fazer ajustes conforme necessário.
+
+11. **Considere a Ajuda de Profissionais**: Se possível, trabalhe com um treinador ou especialista em fitness para obter orientação personalizada e garantir que você esteja no caminho certo.
+
+Lembre-se de que a eficiência no treinamento pode variar de pessoa para pessoa, então é importante encontrar o que funciona melhor para você.",2176,0.999999999975,0.25,0.782036163910016,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:53:43.919966,45,515,,100.0,37.5,75.0,43.75,0.508009040971254,0.0,0.999999999975
+E2,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","O artigo de Einstein, publicado em 1905, intitulado ""Sobre a Eletrodinâmica dos Corpos em Movimento"", tem como objetivo principal apresentar a Teoria da Relatividade Especial. Neste trabalho, Einstein propõe que as leis da física são as mesmas para todos os observadores inerciais e que a velocidade da luz no vácuo é constante, independentemente do movimento do observador ou da fonte de luz.
+
+Os principais objetivos e resultados do artigo incluem:
+
+1. **Revisão das noções de espaço e tempo**: Einstein argumenta que espaço e tempo não são entidades absolutas, mas sim interligadas em um único continuum espaço-temporal.
+
+2. **Equivalência entre massa e energia**: O artigo culmina na famosa equação \(E=mc^2\), que estabelece a equivalência entre massa (m) e energia (E), onde \(c\) é a velocidade da luz.
+
+3. **Mudança na percepção da simultaneidade**: Einstein demonstra que eventos que são simultâneos para um observador podem não ser simultâneos para outro que esteja em movimento relativo.
+
+Essas ideias revolucionaram a física, alterando a compreensão da gravidade, do movimento e da estrutura do universo. A Teoria da Relatividade Especial teve um impacto profundo em várias áreas da ciência e continua a ser uma das bases da física moderna.",1252,0.3333333333,1.0,0.8340245685080934,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:54:40.866765,34,99,,14.285714285714285,81.25,87.5,43.75,0.5418394754520233,0.0,1.0
+E3,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Para fornecer uma resposta precisa, seria necessário saber qual artigo específico de Einstein você está se referindo, já que ele escreveu muitos artigos ao longo de sua carreira, abordando diversos tópicos em física, como a teoria da relatividade, o efeito fotoelétrico, entre outros.
+
+Se você puder especificar o título do artigo ou o tema que está interessado, ficarei feliz em ajudar a explicar o método utilizado nesse trabalho!",432,0.94999999997625,1.0,0.0,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:55:32.621884,42,570,,57.14285714285714,81.25,31.25,43.75,0.48749999999406246,0.0,1.0
+E4,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Parece que você está se referindo ao ""artigo de Einstein"", mas não especificou qual artigo em particular. Albert Einstein publicou vários artigos importantes ao longo de sua carreira, sendo os mais notáveis os que tratam da teoria da relatividade, tanto a especial (1905) quanto a geral (1915).
+
+1. **Teoria da Relatividade Especial (1905)**: Este artigo introduziu conceitos revolucionários, como a equivalência entre massa e energia (E=mc²) e a ideia de que as leis da física são as mesmas para todos os observadores inerciais. Isso teve um impacto profundo na física moderna e na nossa compreensão do espaço e do tempo.
+
+2. **Teoria da Relatividade Geral (1915)**: Neste artigo, Einstein propôs que a gravidade não é uma força no sentido tradicional, mas sim uma curvatura do espaço-tempo causada pela presença de massa. Isso levou a novas previsões sobre a gravidade, como a existência de ondas gravitacionais e a curvatura da luz em campos gravitacionais fortes.
+
+Se você estiver se referindo a um artigo específico ou a um resultado particular, por favor, forneça mais detalhes para que eu possa oferecer uma resposta mais precisa.",1137,0.9999999999666667,1.0,0.6835870374026255,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:56:51.793933,44,321,,85.71428571428571,81.25,62.5,43.75,0.6708967593423231,0.0,1.0
+E5,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Para fornecer uma resposta mais precisa, seria útil saber a qual artigo específico de Einstein você está se referindo, já que ele escreveu muitos artigos ao longo de sua carreira, abordando temas como a relatividade, a teoria quântica, a gravitação e outros.
+
+Se você estiver se referindo ao artigo de 1905 sobre a relatividade restrita, por exemplo, as principais conclusões incluem a equivalência entre massa e energia (E=mc²) e a ideia de que as leis da física são as mesmas para todos os observadores inerciais, além de que a velocidade da luz é constante em todos os referenciais.
+
+Se puder especificar qual artigo ou tema você gostaria de discutir, ficarei feliz em ajudar!",680,,0.0,0.0,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:57:30.004009,38,141,The LLM generation was not completed. Please increase the max_tokens and try again.,,18.75,31.25,43.75,0.0,0.0,0.0
+E6,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Para responder à sua pergunta, eu precisaria de mais informações sobre qual experimento específico você está se referindo. Existem muitos experimentos em diversas áreas, como psicologia, física, biologia, entre outros. Se você puder fornecer mais detalhes, ficarei feliz em ajudar!",281,0.49999999995,1.0,0.0,0.0,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:58:00.878105,32,40,,28.57142857142857,81.25,31.25,43.75,0.3749999999875,0.0,1.0
+E7,5,"prévia.(7) As seguintes mensurações foram realizadas do
+lado direito  do corpo: bíceps braquial (EMBB), tríceps
+braquial (EMTB), vasto laterial (EMVL) e reto femoral
+(EMRF). As mensurações do membro superior e infe-
+rior foram realizadas com os participantes em pé e na
+posição supinada, respectivamente. As mensurações
+nas faces anterior e posterior do braço foram realiza-
+das a 60% da distância entre o epicôndilo lateral do
+úmero e o acrômio. As mensurações dos músculos da
+coxa foram realizadas a 50% da distância entre o côn-
+dilo lateral do fêmur e o trocânter maior. O membro
+foi contido para minimizar a movimentação indese-
+jável durante as mensurações. Os pontos de medição
+foram marcados com henna para garantir a repetibili-
+dade antes e após a intervenção. As marcações foram
+retocadas semanalmente. As imagens foram adquiridas entre 48 e 72 horas
+após a última sessão de treinamento, a fim de evitar
+possíveis interferências do aumento de volume muscu -","A avaliação da espessura muscular pode ser realizada por meio de diferentes métodos, dependendo do contexto e dos objetivos da análise. Aqui estão algumas das abordagens mais comuns:
+
+1. **Ultrassonografia**: Este é um método não invasivo que utiliza ondas sonoras para criar imagens dos músculos. A espessura muscular pode ser medida diretamente nas imagens obtidas, permitindo uma avaliação precisa.
+
+2. **Ressonância Magnética (RM)**: A RM fornece imagens detalhadas dos músculos e pode ser utilizada para medir a espessura muscular com alta precisão. É especialmente útil em pesquisas e diagnósticos clínicos.
+
+3. **Tomografia Computadorizada (TC)**: Semelhante à RM, a TC pode ser utilizada para avaliar a composição muscular e a espessura, embora envolva exposição à radiação.
+
+4. **Densitometria por absorção de raios X de dupla energia (DEXA)**: Este método é mais comumente utilizado para avaliar a composição corporal, mas também pode fornecer informações sobre a massa muscular.
+
+5. **Medidas antropométricas**: Técnicas mais simples, como a medição da circunferência do braço ou da coxa, podem ser utilizadas para estimar a espessura muscular, embora sejam menos precisas do que os métodos de imagem.
+
+6. **Bioimpedância elétrica**: Este método mede a resistência do corpo à passagem de uma corrente elétrica, permitindo estimar a massa muscular e a composição corporal.
+
+7. **Avaliação funcional**: Em alguns casos, a espessura muscular pode ser avaliada indiretamente por meio de testes de força e funcionalidade muscular.
+
+Cada um desses métodos tem suas vantagens e limitações, e a escolha do método pode depender de fatores como a disponibilidade de equipamentos, o nível de precisão desejado e o contexto clínico ou de pesquisa.",1746,0.8055555555287036,0.5,0.8817966339570251,0.35294117647058826,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T22:59:12.227621,38,179,,42.857142857142854,50.0,100.0,100.0,0.6350733414890792,0.35294117647058826,0.8817966339570251
+E8,5,"pectivamente. O TE foi expresso em diferenças absolu -
+tas (pré e pós) entre os valores brutos das variáveis, em-
+pregando-se a diferença entre duas médias baseada em
+unidades padronizada (valor d de Cohen). Os valores
+d de Cohen foram interpretados qualitativamente se-
+gundo os seguintes limiares: <0,2, trivial; 0,2 a 0,6, pe-
+queno; 0,6 a 1,2, moderado; 1,2 a 2,0, grande; 2,0 a 4,0,
+muito grande e >4,0, quase perfeito. Na presença de so-
+breposição de intervalos de confiança de 90%, valores
+positivos e negativos pequenos atribuídos à magnitude
+foram considerados incertos. Caso contrário, a magni -
+tude observada foi a magnitude considerada. As análi-
+ses estatísticas foram realizadas por meio do software
+(SPSS), versão 22.0 (IBM Corp., Armonk, NY, EUA).
+O nível de significância estabelecido foi de p≤0,05.
+Tabela 1. Programas de treinamento distribuído e de corpo inteiro
+Sessão Segunda-feira Terça-feira Quarta-feira Quinta-feira Sexta-feiraTotal de séries por","A análise estatística pode ser realizada de várias maneiras, dependendo do tipo de dados, dos objetivos da pesquisa e das ferramentas disponíveis. Aqui estão os passos gerais que costumam ser seguidos em uma análise estatística:
+
+1. **Definição do Problema**: Antes de qualquer análise, é importante definir claramente a pergunta de pesquisa ou o problema que se deseja resolver.
+
+2. **Coleta de Dados**: Os dados podem ser coletados através de experimentos, questionários, observações ou fontes secundárias. É essencial garantir que os dados sejam representativos e de boa qualidade.
+
+3. **Preparação dos Dados**: Isso inclui a limpeza dos dados (remover ou corrigir dados faltantes ou errôneos), a transformação de variáveis (como normalização ou padronização) e a criação de novas variáveis, se necessário.
+
+4. **Análise Descritiva**: Antes de realizar análises mais complexas, é comum começar com análises descritivas, que incluem o cálculo de médias, medianas, modas, desvios padrão, e a criação de gráficos (como histogramas e boxplots) para visualizar os dados.
+
+5. **Escolha do Método Estatístico**: Dependendo da natureza dos dados e das hipóteses a serem testadas, diferentes métodos estatísticos podem ser utilizados, como testes de hipóteses (t-test, ANOVA), regressão (linear, logística), análise de variância, entre outros.
+
+6. **Execução da Análise**: Utilizando softwares estatísticos (como R, Python, SPSS, SAS, etc.), os métodos escolhidos são aplicados aos dados.
+
+7. **Interpretação dos Resultados**: Os resultados da análise são interpretados em relação à pergunta de pesquisa original. Isso pode incluir a avaliação de significância estatística, o tamanho do efeito e a relevância prática dos resultados.
+
+8. **Relato dos Resultados**: Finalmente, os resultados são documentados em um relatório ou apresentação, incluindo gráficos, tabelas e uma discussão sobre as implicações dos achados.
+
+9. **Revisão e Validação**: Em muitos casos, é importante revisar a análise e, se possível, validar os resultados com dados adicionais ou por meio de replicação.
+
+Cada um desses passos pode variar em complexidade e abordagem, dependendo do contexto específico da análise estatística. Se você tiver um exemplo específico ou um contexto em mente, posso fornecer detalhes mais direcionados.",2300,0.99999999995,0.0,0.0,0.16326530612244897,openai/gpt-4o-mini,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:01:14.234510,36,136,,71.42857142857143,18.75,31.25,87.5,0.29081632651811223,0.0,0.99999999995

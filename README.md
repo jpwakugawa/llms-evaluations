@@ -25,6 +25,14 @@ Este repositório fornece uma estrutura para avaliar pipelines de Geração Aume
 pip install -e ."[dev]"
 ```
 
+2. **Configuração do pre-commit**
+O pre-commit serve para manter o padrão do projeto no momento do commit. Para configurá-lo, use os comandos:
+
+```bash
+pre-commit install
+pre-commit install --hook-type commit-msg
+```
+
 2. **Configurar variáveis ​​de ambiente:**
 Defina suas chaves de API e IDs de modelo .env.
 

@@ -1,0 +1,10 @@
+{
+  "total_test_cases": 8,
+  "successful_evaluations": 7,
+  "average_context_precision": 0.7984126983780886,
+  "average_context_recall": 0.59375,
+  "average_response_relevancy": 0.39768055047222,
+  "average_faithfulness": 0.06452581032412966,
+  "evaluation_date": "2025-09-11T23:01:14.242589",
+  "model_used": "openai/gpt-4o-mini"
+}

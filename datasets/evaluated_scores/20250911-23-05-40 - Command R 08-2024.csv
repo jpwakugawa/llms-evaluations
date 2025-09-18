@@ -1,0 +1,221 @@
+id,retrieved_contexts_count,top_context,agent_response,agent_response_length,context_precision,context_recall,response_relevancy,faithfulness,model_name,embedding_model,vector_store,evaluation_timestamp,user_input_length,expected_output_length,context_precision_percentile,context_recall_percentile,response_relevancy_percentile,faithfulness_percentile,average_score,min_score,max_score
+E1,5,"mento (oito semanas). Os achados deste estudo podem
+aumentar a adesão ao exercício, uma vez que permitem
+a adequação do programa de treinamento às necessida-
+des individuais. Os profissionais especializados em trei-
+namento de força e condicionamento podem utilizar
+uma ampla gama de frequências de treinamento para
+otimizar a força e a hipertrofia muscular com um deter-
+minado volume semanal.
+ ❚CONCLUSÃO
+Os programas de treinamento distribuído e de corpo
+inteiro promoveram ganho semelhante de força e es-
+pessura muscular nos membros superiores e inferiores.
+Esses achados sugerem que ambas as estratégias são
+igualmente eficazes em promover adaptações muscula -
+res em indivíduos destreinados durante a fase inicial do
+treinamento (oito semanas).
+ ❚AGRADECIMENTOS
+À Fundação de Amparo à Pesquisa e Inovação do Espírito
+Santo (parecer 84417625/2018) e à Fundação para a
+Ciência e a T ecnologia (UID04045/2020) pelas bolsas
+concedidas para o estudo. As agências financiadoras","Para treinar de forma eficiente, é importante seguir algumas estratégias e considerar alguns fatores. Aqui estão algumas dicas para ajudá-lo a otimizar seus treinos:
+
+1. Defina seus objetivos: Determine o que você deseja alcançar com o treinamento. Quer aumentar a força, melhorar a resistência, perder peso ou ganhar massa muscular? Definir objetivos claros ajudará a guiar seu programa de treino e a medir seu progresso.
+
+2. Crie um plano de treino estruturado: Desenvolva um plano de treino que seja adequado às suas metas e nível de condicionamento físico atual. Considere fatores como frequência, duração e intensidade dos treinos. Um plano bem estruturado pode incluir exercícios específicos, séries, repetições e períodos de descanso.
+
+3. Variedade e equilíbrio: Inclua uma variedade de exercícios em seu programa para trabalhar diferentes grupos musculares e evitar o tédio. Combine exercícios de resistência, cardio e flexibilidade para obter um treinamento completo. O equilíbrio entre esses aspectos é essencial para um desenvolvimento físico saudável.
+
+4. Ajuste a intensidade: Ajuste a intensidade dos seus treinos de acordo com sua capacidade e objetivos. Comece gradualmente e vá aumentando a intensidade à medida que seu corpo se adapta. Isso ajuda a evitar lesões e garante um progresso constante.
+
+5. Intervalos de descanso adequados: Permita que seu corpo se recupere entre os treinos. Os intervalos de descanso são importantes para a reparação e crescimento muscular. Respeite os períodos de descanso recomendados para cada tipo de exercício e ouça os sinais do seu corpo.
+
+6. Nutrição adequada: A nutrição é fundamental para o sucesso do seu treino. Consuma uma dieta equilibrada e adequada às suas necessidades energéticas e aos seus objetivos. Certifique-se de ingerir proteínas suficientes para a recuperação muscular e carboidratos para fornecer energia durante os treinos.
+
+7. Hidratação: Mantenha-se bem hidratado antes, durante e depois dos treinos. A hidratação adequada é crucial para o desempenho e recuperação do corpo.
+
+8. Monitoramento e registro: Registre seus treinos, incluindo exercícios, séries, repetições e cargas utilizadas. Isso permite que você acompanhe seu progresso e faça ajustes conforme necessário. Manter um registro também pode ser motivador, mostrando suas conquistas ao longo do tempo.
+
+9. Considere orientação profissional: Se você é iniciante ou deseja melhorar significativamente seu desempenho, considerar a orientação de um profissional de educação física ou treinador pessoal pode ser benéfico. Eles podem elaborar um programa personalizado e orientá-lo durante o processo.
+
+10. Consciência corporal: Ouça seu corpo e preste atenção aos sinais de fadiga, dor ou desconforto. Evite treinar quando estiver muito cansado ou com lesões. Respeitar os limites do seu corpo é essencial para evitar lesões e manter um treinamento saudável.
+
+Lembre-se de que a consistência é chave para o sucesso. Treine regularmente e mantenha um compromisso a longo prazo com a sua saúde e condicionamento físico.",3050,0.6388888888675925,0.75,0.1454607370734867,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:06:56.059333,45,515,50.0,50.0,62.5,43.75,0.3835874064852698,0.0,0.75
+E2,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","O objetivo do artigo Einstein é apresentar e explicar as teorias e ideias revolucionárias de Albert Einstein, um dos maiores físicos da história. Este artigo visa fornecer uma compreensão abrangente das contribuições de Einstein para a ciência, particularmente em áreas como a teoria da relatividade e a mecânica quântica.
+
+O artigo pode abordar temas como:
+
+- A teoria da relatividade especial e geral, incluindo suas implicações na compreensão do espaço-tempo e na física moderna.
+- A famosa equação E=mc² e sua importância na compreensão da equivalência entre massa e energia.
+- As descobertas de Einstein sobre a natureza da luz e a teoria quântica.
+- O impacto de suas ideias na física teórica e experimental.
+- A influência de Einstein na comunidade científica e na sociedade em geral.
+
+O objetivo é fornecer uma visão clara e acessível das teorias complexas de Einstein, permitindo que leitores de diferentes níveis de conhecimento possam entender suas ideias revolucionárias e seu legado duradouro na ciência.",1017,0.4777777777618519,1.0,0.11179151048859697,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:07:30.499396,34,99,37.5,81.25,50.0,43.75,0.3973923220626122,0.0,1.0
+E3,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Desculpe, não entendi a sua pergunta. Você poderia fornecer mais detalhes sobre o artigo Einstein ou o método que gostaria de saber?",132,0.36666666664833336,1.0,0.5564935447504182,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:07:55.321551,42,570,25.0,81.25,100.0,43.75,0.4807900528496879,0.0,1.0
+E4,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Desculpe, não entendi sua pergunta. Você poderia esclarecer a que artigo se refere como ""artigo Einstein""?",106,0.7555555555303703,0.5,0.0,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:08:22.119207,44,321,62.5,31.25,25.0,43.75,0.3138888888825926,0.0,0.7555555555303703
+E5,5,"einstein (São Paulo). 2021;19:1-8 ❚RESULTADOS
+As mensurações iniciais não diferiram (p>0,05) entre
+os grupos. Os valores d de Cohen reportados para todos
+os desfechos podem ser visualizados na figura 1, sendo
+expressos na forma de tamanho do efeito ± intervalo
+de confiança de 90% para comparação das diferenças
+absolutas entre os valores brutos das variáveis. A área
+em cinza corresponde a diferenças triviais.
+Espessura muscular
+O tempo teve efeito significante (F1,31=92,444; p<0,001;
+η2
+p=0,841) sobre EMBB, porém não houve interações
+significantes entre grupo e tempo (F1,31=0,049; p=0,804;
+η2
+p=0,017). A EMBB aumentou entre a linha de referên-
+cia e o período pós-intervenção tanto no Grupo Rotina
+Distribuída (2,9mm; 9,1%; p=0,001; TE=0,48) quan-
+to no Grupo Rotina de Corpo Inteiro (3,5mm; 11,1%;
+p=0,001; TE=0,50) (T abela 3).
+O tempo teve efeito significante (F1,31=156,506;
+p<0,001; η2
+p=0,835) sobre EMTB, porém não houve in-","Desculpe, não estou familiarizado com o artigo específico que você mencionou. Poderia fornecer mais detalhes ou o título completo do artigo para que eu possa ajudá-lo a encontrar as conclusões?",193,0.19999999998,0.0,0.0,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:08:45.875518,38,141,12.5,12.5,25.0,43.75,0.049999999995,0.0,0.19999999998
+E6,5,"supino (1RMSUPINO) e agachamento (1RMAGACHAMENTO).
+O teste de 1RMAGACHAMENTO foi realizado com 90 graus de
+amplitude usando o smith machine. A força máxima dinâ-
+mica foi mensurada no início e final do estudo. O pro -
+tocolo de teste foi criado com bases em recomendações
+disponibilizadas na literatura.(6) Antes do teste inicial, os
+participantes foram instruídos a não realizar exercícios
+além das ativid ades cotidianas por um mínimo de 72
+horas. As mesmas instruções foram repetidas antes do
+teste final.
+Rotina de treinamento distribuída ou de corpo inteiro3
+einstein (São Paulo). 2021;19:1-8Resumidamente, os participantes realizaram um
+aquecimento geral correspondente a uma caminhada
+de 5 minutos em esteira (Movement T echnology, São
+Paulo, Brasil) a 60% da frequência cardíaca máxima,
+seguido de duas séries específicas de aquecimento
+executada com técnica adequada. A primeira série foi
+executada com aproximadamente 50% do peso estima-","Desculpe, não entendi a que experimento você está se referindo. Por favor, forneça mais detalhes para que eu possa ajudá-lo com sua pergunta.",141,0.999999999975,1.0,0.0,0.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:09:08.589200,32,40,100.0,81.25,25.0,43.75,0.49999999999375,0.0,1.0
+E7,5,"prévia.(7) As seguintes mensurações foram realizadas do
+lado direito  do corpo: bíceps braquial (EMBB), tríceps
+braquial (EMTB), vasto laterial (EMVL) e reto femoral
+(EMRF). As mensurações do membro superior e infe-
+rior foram realizadas com os participantes em pé e na
+posição supinada, respectivamente. As mensurações
+nas faces anterior e posterior do braço foram realiza-
+das a 60% da distância entre o epicôndilo lateral do
+úmero e o acrômio. As mensurações dos músculos da
+coxa foram realizadas a 50% da distância entre o côn-
+dilo lateral do fêmur e o trocânter maior. O membro
+foi contido para minimizar a movimentação indese-
+jável durante as mensurações. Os pontos de medição
+foram marcados com henna para garantir a repetibili-
+dade antes e após a intervenção. As marcações foram
+retocadas semanalmente. As imagens foram adquiridas entre 48 e 72 horas
+após a última sessão de treinamento, a fim de evitar
+possíveis interferências do aumento de volume muscu -","A avaliação da espessura muscular é um processo que evoluiu ao longo do tempo e envolve diversas técnicas e métodos. Aqui estão algumas formas comuns de avaliar a espessura muscular:
+
+1. Ultrassonografia: Este método é amplamente utilizado e considerado não invasivo. A ultrassonografia utiliza ondas sonoras de alta frequência para criar imagens dos tecidos internos do corpo, incluindo os músculos. A espessura muscular pode ser medida com precisão através da análise das imagens geradas.
+
+2. Ressonância Magnética (MRI): A ressonância magnética é uma técnica avançada que fornece imagens detalhadas dos tecidos moles, incluindo músculos. Ela utiliza campos magnéticos e ondas de rádio para criar imagens em 3D, permitindo uma avaliação precisa da espessura e estrutura muscular.
+
+3. Tomografia Computadorizada (CT): Embora menos comum para avaliação muscular, a tomografia computadorizada pode ser utilizada para medir a espessura muscular. Este método utiliza raios-X e um computador para gerar imagens transversais do corpo, fornecendo informações sobre a composição muscular.
+
+4. Bioimpedância: A bioimpedância é uma técnica que mede a resistência elétrica do corpo para estimar a composição corporal, incluindo a massa muscular. Embora não forneça uma medida direta da espessura muscular, pode ser útil para monitorar mudanças na composição corporal ao longo do tempo.
+
+5. Medidas Antropométricas: Medidas simples, como circunferência muscular e dobras cutâneas, podem ser utilizadas para estimar a espessura muscular. Embora não sejam tão precisas quanto os métodos acima, podem ser úteis em situações onde os recursos são limitados.
+
+É importante destacar que a avaliação da espessura muscular é frequentemente realizada por profissionais da saúde, como fisioterapeutas, nutricionistas ou médicos, que possuem a formação e os equipamentos necessários para obter resultados precisos.",1891,0.9999999999666667,0.5,0.273460849747266,0.6,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:10:10.318696,38,179,87.5,31.25,87.5,87.5,0.5933652124284832,0.273460849747266,0.9999999999666667
+E8,5,"pectivamente. O TE foi expresso em diferenças absolu -
+tas (pré e pós) entre os valores brutos das variáveis, em-
+pregando-se a diferença entre duas médias baseada em
+unidades padronizada (valor d de Cohen). Os valores
+d de Cohen foram interpretados qualitativamente se-
+gundo os seguintes limiares: <0,2, trivial; 0,2 a 0,6, pe-
+queno; 0,6 a 1,2, moderado; 1,2 a 2,0, grande; 2,0 a 4,0,
+muito grande e >4,0, quase perfeito. Na presença de so-
+breposição de intervalos de confiança de 90%, valores
+positivos e negativos pequenos atribuídos à magnitude
+foram considerados incertos. Caso contrário, a magni -
+tude observada foi a magnitude considerada. As análi-
+ses estatísticas foram realizadas por meio do software
+(SPSS), versão 22.0 (IBM Corp., Armonk, NY, EUA).
+O nível de significância estabelecido foi de p≤0,05.
+Tabela 1. Programas de treinamento distribuído e de corpo inteiro
+Sessão Segunda-feira Terça-feira Quarta-feira Quinta-feira Sexta-feiraTotal de séries por","A análise estatística é um processo que envolve a coleta, organização e interpretação de dados para extrair informações relevantes e tomar decisões fundamentadas. O processo pode variar dependendo do tipo de dados e do objetivo da análise, mas geralmente segue alguns passos básicos:
+
+1. Definição do problema: Primeiro, é importante definir claramente o objetivo da análise e as perguntas que se deseja responder. Isso ajuda a determinar o tipo de dados necessários e a abordagem estatística adequada.
+
+2. Coleta de dados: Os dados são coletados de diversas fontes, como pesquisas, experimentos, registros históricos, entre outros. É importante garantir que os dados sejam representativos e confiáveis para uma análise precisa.
+
+3. Limpeza e organização dos dados: Os dados coletados podem conter erros, valores faltantes ou inconsistências. É necessário limpar e organizar os dados, removendo valores inválidos e tratando os dados de forma adequada para garantir a qualidade da análise.
+
+4. Análise exploratória: Nesta etapa, os dados são examinados e visualizados para obter uma compreensão inicial. Gráficos, tabelas e medidas estatísticas básicas são utilizados para identificar padrões, tendências e possíveis problemas nos dados.
+
+5. Escolha da técnica estatística: Com base na natureza dos dados e nas perguntas a serem respondidas, é selecionada a técnica estatística mais adequada. Isso pode incluir testes de hipótese, análise de regressão, análise de variância (ANOVA), análise de correlação, entre outras.
+
+6. Aplicação da técnica estatística: A técnica selecionada é aplicada aos dados para obter resultados e estimativas. Os cálculos são realizados de acordo com os métodos estatísticos específicos, utilizando ferramentas estatísticas ou softwares especializados.
+
+7. Interpretação dos resultados: Os resultados obtidos são interpretados à luz do contexto do problema. Os valores estatísticos são traduzidos em informações significativas e relevantes para a tomada de decisão.
+
+8. Comunicação dos resultados: Os resultados da análise são apresentados de forma clara e concisa, geralmente utilizando gráficos, tabelas e resumos escritos. A comunicação eficaz dos resultados é essencial para que os tomadores de decisão possam compreender e utilizar as informações.
+
+É importante ressaltar que a análise estatística é uma ferramenta poderosa, mas requer conhecimento e cuidado na sua aplicação. A escolha correta das técnicas e a interpretação adequada dos resultados são cruciais para garantir a confiabilidade e a validade das conclusões.",2554,0.94999999997625,1.0,0.21983612585785753,1.0,cohere/command-r-08-2024,sentence-transformers/all-MiniLM-L6-v2,Pinecone,2025-09-11T23:11:05.753336,36,136,75.0,81.25,75.0,100.0,0.7924590314585268,0.21983612585785753,1.0
